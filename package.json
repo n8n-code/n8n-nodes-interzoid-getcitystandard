@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-interzoid-getcitystandard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Standardizes US/international city names for queries, analytics, and data merging.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-interzoid-getcitystandard",
